@@ -18,7 +18,7 @@
         "php": "^8.2",
         "illuminate/notifications": "^12.0|^13.0",
         "illuminate/support": "^12.0|^13.0",
-        "vonage/client-core": "^4.0.4"
+        "vonage/client-core": "^4.15"
     },
     "require-dev": {
         "guzzlehttp/guzzle": "^7.15.2|^8.0.1",
